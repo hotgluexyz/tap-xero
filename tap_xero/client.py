@@ -241,7 +241,7 @@ class XeroClient():
             "grant_type": "refresh_token",
             "refresh_token": config["refresh_token"],
         }
-        resp = self.session.post("https://identity.xero.com/connect/token", headers=headers, data=post_body)
+        resp = self.session.post("https://identity.xero.com/connect/token", headers=headers, data=post_body, timeout=300)
 
         if resp.status_code != 200:
             self.raise_for_error(resp)
