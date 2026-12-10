@@ -217,6 +217,14 @@ def retry_after_wait_gen():
         LOGGER.info("API rate limit exceeded -- sleeping for %s seconds", sleep_time_str)
         yield math.floor(float(sleep_time_str))
 
+def _mask_secret(value, visible=4):
+    """Return a log-safe suffix, e.g. abcdef -> ***cdef."""
+    secret = "" if value is None else str(value)
+    if len(secret) <= visible:
+        return "***"
+    return f"***{secret[-visible:]}"
+
+
 class XeroClient():
     def __init__(self, config):
         self.session = requests.Session()
@@ -247,7 +255,11 @@ class XeroClient():
             self.raise_for_error(resp)
         else:
             resp = resp.json()
-            LOGGER.info(f"Completed refresh of OAuth tokens. response={resp}")
+            logged = {
+                key: _mask_secret(value) if key in ("access_token", "refresh_token") else value
+                for key, value in resp.items()
+            }
+            LOGGER.info("Completed refresh of OAuth tokens. response=%s", logged)
 
             # Write to config file
             config['refresh_token'] = resp["refresh_token"]
