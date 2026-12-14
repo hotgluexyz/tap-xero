@@ -173,6 +173,10 @@ class TapXero(Tap):
         print(catalog_text)
         return catalog_text
 
+    @classmethod
+    def confirm_fetch_access_token_support(cls) -> bool:
+        return True
+
     def sync_all(self) -> None:
         config_path = str(self.config_file)
         catalog = _sdk_catalog_to_singer(self.catalog)

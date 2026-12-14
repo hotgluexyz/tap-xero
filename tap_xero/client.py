@@ -217,6 +217,10 @@ class _AuthContext:
         self.tap_name = self.name
         self._tap = self
 
+    @classmethod
+    def confirm_fetch_access_token_support(cls) -> bool:
+        return True
+
 
 class XeroClient():
     def __init__(self, config, config_path=None):
