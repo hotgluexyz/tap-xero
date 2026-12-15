@@ -1,0 +1,124 @@
+interactions:
+- request:
+    body: grant_type=refresh_token
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '24'
+      Content-Type:
+      - application/x-www-form-urlencoded
+      User-Agent:
+      - python-requests/2.29.0
+    method: POST
+    uri: https://identity.xero.com/connect/token
+  response:
+    body:
+      string: '{"access_token": "eyJ***", "expires_in": 8058, "token_type": "-Fallback-scrubbed-yyYQgr",
+        "refresh_token": "2fm***", "scope": "-Fallback-scrubbed-mkLHAjBmLWZeEFBYNTwLxTvPPMNyXSwkeCVhPQrDkeGXZhzzWUUtBMQtBQbRWZNcqxGOCGxBiAnUZwWeubfDkuNOQsIBmlhjJgiyeCzonjwDibhWrnRhIipymvVtzoFSDghAFHCUwnkmLckwXnSqeNDL"}'
+    headers:
+      Cache-Control:
+      - max-age=0, no-cache, no-store
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '300'
+      Content-Type:
+      - application/json; charset=UTF-8
+      Date:
+      - Mon, 14 Dec 2026 19:53:19 GMT
+      Expires:
+      - Mon, 14 Dec 2026 19:53:19 GMT
+      Pragma:
+      - no-cache
+      Server:
+      - tpzgw-c-s
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - application/json
+    method: GET
+    uri: https://api.xero.com/api.xro/2.0/TaxRates
+  response:
+    body:
+      string: '{"Id": "-Fallback-scrubbed-vyvMNfgDabhNYvUkNPObpVbaNpYQxvBtCjQr", "Status":
+        "-Fallback-scrubbed-bP", "ProviderName": "-Fallback-scrubbed-OGIPDiA", "DateTimeUTC":
+        "-Fallback-scrubbed-TQKGdIBuvpBnMiGJsiVCw", "TaxRates": [{"Name": "Fake-Paul
+        Hanson", "TaxType": "-Fallback-scrubbed-csZlvsX", "ReportTaxType": "-Fallback-scrubbed-csZlvsX",
+        "CanApplyToAssets": false, "CanApplyToEquity": false, "CanApplyToExpenses":
+        false, "CanApplyToLiabilities": false, "CanApplyToRevenue": false, "DisplayTaxRate":
+        -654.52255649322, "EffectiveRate": -654.52255649322, "Status": "-Fallback-scrubbed-CRHdGL",
+        "TaxComponents": [{"Name": "Fake-Paul Hanson", "Rate": -654.52255649322, "IsCompound":
+        false, "IsNonRecoverable": false}]}, {"Name": "Fake-Michael Beasley", "TaxType":
+        "-Fallback-scrubbed-ukpRBH", "CanApplyToAssets": false, "CanApplyToEquity":
+        false, "CanApplyToExpenses": false, "CanApplyToLiabilities": false, "CanApplyToRevenue":
+        false, "DisplayTaxRate": -7589811.3704779, "EffectiveRate": -7589811.3704779,
+        "Status": "-Fallback-scrubbed-CRHdGL", "TaxComponents": [{"Name": "Fake-Michael
+        Beasley", "Rate": -7589811.3704779, "IsCompound": false, "IsNonRecoverable":
+        false}]}, {"Name": "Fake-Pamela Murphy", "TaxType": "-Fallback-scrubbed-sPulbQfgVeGe",
+        "ReportTaxType": "-Fallback-scrubbed-sPulbQfgVeGe", "CanApplyToAssets": false,
+        "CanApplyToEquity": false, "CanApplyToExpenses": false, "CanApplyToLiabilities":
+        false, "CanApplyToRevenue": false, "DisplayTaxRate": -654.52255649322, "EffectiveRate":
+        -654.52255649322, "Status": "-Fallback-scrubbed-CRHdGL", "TaxComponents":
+        [{"Name": "Fake-Benjamin Grant", "Rate": -654.52255649322, "IsCompound": false,
+        "IsNonRecoverable": false}]}, {"Name": "Fake-Daryl Lester", "TaxType": "-Fallback-scrubbed-RLdH",
+        "ReportTaxType": "-Fallback-scrubbed-RLdH", "CanApplyToAssets": false, "CanApplyToEquity":
+        false, "CanApplyToExpenses": false, "CanApplyToLiabilities": false, "CanApplyToRevenue":
+        false, "DisplayTaxRate": -654.52255649322, "EffectiveRate": -654.52255649322,
+        "Status": "-Fallback-scrubbed-CRHdGL", "TaxComponents": [{"Name": "Fake-Elizabeth
+        Lyons", "Rate": -654.52255649322, "IsCompound": false, "IsNonRecoverable":
+        false}]}, {"Name": "Fake-Kimberly Mccall", "TaxType": "-Fallback-scrubbed-rWfQo",
+        "ReportTaxType": "-Fallback-scrubbed-rWfQo", "CanApplyToAssets": false, "CanApplyToEquity":
+        false, "CanApplyToExpenses": false, "CanApplyToLiabilities": false, "CanApplyToRevenue":
+        false, "DisplayTaxRate": -56793.4973934714, "EffectiveRate": -56793.4973934714,
+        "Status": "-Fallback-scrubbed-CRHdGL", "TaxComponents": [{"Name": "Fake-Christine
+        Dominguez", "Rate": -56793.4973934714, "IsCompound": false, "IsNonRecoverable":
+        false}]}, {"Name": "Fake-Kimberly Mccall", "TaxType": "-Fallback-scrubbed-JXzsju",
+        "CanApplyToAssets": false, "CanApplyToEquity": false, "CanApplyToExpenses":
+        false, "CanApplyToLiabilities": false, "CanApplyToRevenue": false, "DisplayTaxRate":
+        -654.52255649322, "EffectiveRate": -654.52255649322, "Status": "-Fallback-scrubbed-CRHdGL",
+        "TaxComponents": [{"Name": "Fake-Kimberly Mccall", "Rate": -654.52255649322,
+        "IsCompound": false, "IsNonRecoverable": false}]}, {"Name": "Fake-Linda Smith",
+        "TaxType": "-Fallback-scrubbed-DqcwQM", "ReportTaxType": "-Fallback-scrubbed-DqcwQM",
+        "CanApplyToAssets": false, "CanApplyToEquity": false, "CanApplyToExpenses":
+        false, "CanApplyToLiabilities": false, "CanApplyToRevenue": false, "DisplayTaxRate":
+        -56793.4973934714, "EffectiveRate": -56793.4973934714, "Status": "-Fallback-scrubbed-CRHdGL",
+        "TaxComponents": [{"Name": "Fake-Richard Olson", "Rate": -56793.4973934714,
+        "IsCompound": false, "IsNonRecoverable": false}]}]}'
+    headers:
+      Cache-Control:
+      - max-age=0, no-cache, no-store
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '3625'
+      Content-Type:
+      - application/json; charset=utf-8
+      Date:
+      - Mon, 14 Dec 2026 19:53:20 GMT
+      Expires:
+      - Mon, 14 Dec 2026 19:53:20 GMT
+      Pragma:
+      - no-cache
+      Server:
+      - tpzgw-c
+      X-AppMinLimit-Remaining:
+      - '9999'
+      X-Client-TLS-ver:
+      - tls1.3
+      X-DayLimit-Remaining:
+      - '995'
+      X-MinLimit-Remaining:
+      - '58'
+    status:
+      code: 200
+      message: OK
+version: 1
