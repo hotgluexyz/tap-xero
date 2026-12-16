@@ -1,0 +1,268 @@
+{
+  "streams": [
+    {
+      "stream": "tax_rates",
+      "tap_stream_id": "tax_rates",
+      "key_properties": [
+        "TaxType"
+      ],
+      "schema": {
+        "type": [
+          "null",
+          "object"
+        ],
+        "properties": {
+          "Name": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "TaxType": {
+            "type": [
+              "string"
+            ]
+          },
+          "TaxComponents": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": [
+                "null",
+                "object"
+              ],
+              "properties": {
+                "Name": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "IsCompound": {
+                  "type": [
+                    "null",
+                    "boolean"
+                  ]
+                },
+                "IsNonRecoverable": {
+                  "type": [
+                    "null",
+                    "boolean"
+                  ]
+                },
+                "Rate": {
+                  "type": [
+                    "null",
+                    "number"
+                  ],
+                  "minimum": -1e+33,
+                  "maximum": 1e+33,
+                  "exclusiveMinimum": true,
+                  "exclusiveMaximum": true
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "Status": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "ReportTaxType": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "CanApplyToAssets": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "CanApplyToEquity": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "CanApplyToExpenses": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "CanApplyToLiabilities": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "CanApplyToRevenue": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "DisplayTaxRate": {
+            "type": [
+              "null",
+              "number"
+            ],
+            "minimum": -1e+33,
+            "maximum": 1e+33,
+            "exclusiveMinimum": true,
+            "exclusiveMaximum": true
+          },
+          "EffectiveRate": {
+            "type": [
+              "null",
+              "number"
+            ],
+            "minimum": -1e+33,
+            "maximum": 1e+33,
+            "exclusiveMinimum": true,
+            "exclusiveMaximum": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "metadata": [
+        {
+          "breadcrumb": [],
+          "metadata": {
+            "table-key-properties": [
+              "TaxType"
+            ],
+            "forced-replication-method": "FULL_TABLE",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "Name"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "TaxType"
+          ],
+          "metadata": {
+            "inclusion": "automatic",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "TaxComponents"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "Status"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "ReportTaxType"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "CanApplyToAssets"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "CanApplyToEquity"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "CanApplyToExpenses"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "CanApplyToLiabilities"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "CanApplyToRevenue"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "DisplayTaxRate"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "EffectiveRate"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        }
+      ]
+    }
+  ]
+}

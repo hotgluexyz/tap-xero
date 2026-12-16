@@ -1,0 +1,357 @@
+{
+  "streams": [
+    {
+      "stream": "journals",
+      "tap_stream_id": "journals",
+      "key_properties": [
+        "JournalID"
+      ],
+      "schema": {
+        "type": [
+          "null",
+          "object"
+        ],
+        "properties": {
+          "JournalID": {
+            "type": [
+              "string"
+            ]
+          },
+          "JournalDate": {
+            "format": "date-time",
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "JournalNumber": {
+            "type": [
+              "null",
+              "integer"
+            ]
+          },
+          "CreatedDateUTC": {
+            "format": "date-time",
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "Reference": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "SourceID": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "SourceType": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "JournalLines": {
+            "items": {
+              "properties": {
+                "JournalID": {
+                  "type": [
+                    "string"
+                  ]
+                },
+                "JournalLineID": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "AccountType": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "AccountID": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "AccountCode": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "TaxName": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "TaxType": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "Description": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "GrossAmount": {
+                  "type": [
+                    "null",
+                    "number"
+                  ]
+                },
+                "NetAmount": {
+                  "type": [
+                    "null",
+                    "number"
+                  ]
+                },
+                "AccountName": {
+                  "type": [
+                    "null",
+                    "string"
+                  ]
+                },
+                "TaxAmount": {
+                  "type": [
+                    "null",
+                    "number"
+                  ]
+                },
+                "TrackingCategories": {
+                  "items": {
+                    "type": [
+                      "null",
+                      "object"
+                    ],
+                    "properties": {
+                      "Status": {
+                        "type": [
+                          "null",
+                          "string"
+                        ]
+                      },
+                      "TrackingCategoryID": {
+                        "type": [
+                          "string"
+                        ]
+                      },
+                      "Option": {
+                        "type": [
+                          "null",
+                          "string"
+                        ]
+                      },
+                      "TrackingCategoryName": {
+                        "type": [
+                          "null",
+                          "string"
+                        ]
+                      },
+                      "TrackingOptionID": {
+                        "type": [
+                          "null",
+                          "string"
+                        ]
+                      },
+                      "TrackingOptionName": {
+                        "type": [
+                          "null",
+                          "string"
+                        ]
+                      },
+                      "Options": {
+                        "items": {
+                          "type": [
+                            "null",
+                            "object"
+                          ],
+                          "properties": {
+                            "IsActive": {
+                              "type": [
+                                "null",
+                                "boolean"
+                              ]
+                            },
+                            "IsDeleted": {
+                              "type": [
+                                "null",
+                                "boolean"
+                              ]
+                            },
+                            "TrackingOptionID": {
+                              "type": [
+                                "null",
+                                "string"
+                              ]
+                            },
+                            "IsArchived": {
+                              "type": [
+                                "null",
+                                "boolean"
+                              ]
+                            },
+                            "Status": {
+                              "type": [
+                                "null",
+                                "string"
+                              ]
+                            },
+                            "Name": {
+                              "type": [
+                                "null",
+                                "string"
+                              ]
+                            },
+                            "HasValidationErrors": {
+                              "type": [
+                                "null",
+                                "boolean"
+                              ]
+                            }
+                          },
+                          "additionalProperties": false
+                        },
+                        "type": [
+                          "null",
+                          "array"
+                        ]
+                      },
+                      "Name": {
+                        "type": [
+                          "null",
+                          "string"
+                        ]
+                      }
+                    },
+                    "additionalProperties": false
+                  },
+                  "type": [
+                    "null",
+                    "array"
+                  ]
+                }
+              },
+              "type": [
+                "null",
+                "object"
+              ],
+              "additionalProperties": false
+            },
+            "type": [
+              "null",
+              "array"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "metadata": [
+        {
+          "breadcrumb": [],
+          "metadata": {
+            "table-key-properties": [
+              "JournalID"
+            ],
+            "forced-replication-method": "INCREMENTAL",
+            "valid-replication-keys": [
+              "JournalNumber"
+            ],
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "JournalID"
+          ],
+          "metadata": {
+            "inclusion": "automatic",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "JournalDate"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "JournalNumber"
+          ],
+          "metadata": {
+            "inclusion": "automatic",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "CreatedDateUTC"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "Reference"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "SourceID"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "SourceType"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        },
+        {
+          "breadcrumb": [
+            "properties",
+            "JournalLines"
+          ],
+          "metadata": {
+            "inclusion": "available",
+            "selected": true
+          }
+        }
+      ]
+    }
+  ]
+}
